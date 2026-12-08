@@ -39,4 +39,4 @@ The local builder uses Python's standard library. Backend setup requires your ow
 
 Keep students/ out of GitHub. Upload only the intended public kit files; configured Apps Script files, service URLs, private conversation links, keys, and student records belong outside the public repository. A rebuild is not a hosting update: upload and verify the served HTML after changes.
 
-This first package has been checked with a local example build. Backend and hosting must be verified in your own account. Redistribution licensing has not yet been selected by the author.
+This first package has been checked with a local example build. Backend and hosting must be verified in your own account. This repository is licensed under the MIT License (see LICENSE).
