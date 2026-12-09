@@ -18,7 +18,7 @@ speech key (see Listen).
   `nextDue` (next scheduled review date), `missCount`.
 - `rootsParts` — the generated breakdown (below), generated once and stored.
 - `hookImage` — the generated illustration (below), generated once and stored.
-- insight (optional, generated): literal meaning, figurative meaning, connotation (prose, an optional compare line, charge, register), related words (word + short gloss), and an optional not-the-same confusable note; plus a small counter of generation attempts
+- `insight` (optional, generated): literal meaning, figurative meaning, connotation (prose, an optional compare line, charge, register), related words (word + short gloss), and an optional not-the-same confusable note; plus a small counter of generation attempts
 
 ## The word card
 

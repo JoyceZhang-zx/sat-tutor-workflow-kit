@@ -29,9 +29,8 @@ records, no keys.
    saved passages (targets in bold, words you missed placed first), so you meet
    the day's words once more as reading — and can listen to the whole passage
    read aloud, moving between passages with Prev / Next.
-
-- **Insight, one tap away.** Under every word, an Insight section unpacks the word four ways: its literal meaning (the original picture it grew from), its figurative meaning, its connotation — the feeling it carries, and how it differs from a near-twin — and its related words, each with a speaker icon so you can hear it. It is where a word stops being a definition and becomes a small network.
-- **Steal words from anywhere.** Reading a hook, an example, a test question, a Contexts passage — select any word you don't know and a small button at the bottom of the screen offers to add it to your studio. Words you meet while studying other words are the best words to learn next.
+6. **Insight, one tap away.** Under every word, an Insight section unpacks the word four ways: its literal meaning (the original picture it grew from), its figurative meaning, its connotation — the feeling it carries, and how it differs from a near-twin — and its related words, each with a speaker icon so you can hear it. It is where a word stops being a definition and becomes a small network.
+7. **Steal words from anywhere.** Reading a hook, an example, a test question, a Contexts passage — select any word you don't know and a small button at the bottom of the screen offers to add it to your studio. Words you meet while studying other words are the best words to learn next.
 
 ## How to use this kit
 
