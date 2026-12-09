@@ -30,6 +30,26 @@ it was born this morning and its whole life fits inside one day.
 a tiny wristwatch on one leg, warm morning light, gentle and a little funny —
 one coherent scene, no text in the image.
 
+### Insight
+
+**Literal meaning**
+"Lasting one day" — from Greek ephēmeros: a creature or fever that lives a single day.
+
+**Figurative meaning**
+Anything that fades almost as soon as it appears — fame, a trend, a mood, a whole season of attention.
+
+**Connotation**
+Literary and a little wistful — it makes short-lived things sound beautiful rather than worthless.
+Compare fleeting: plain and neutral; ephemeral adds the poetry.
+Charge: neutral, tinged melancholy · Register: literary
+
+**Related words**
+fleeting 🔊 — passing quickly, in plain words
+transient 🔊 — staying only a short time (formal; also a person passing through)
+momentary 🔊 — lasting a moment; the everyday word
+evanescent 🔊 — vanishing like vapour; the most poetic of the set
+⚠️ Not the same: ethereal — light, airy, almost heavenly; it describes a quality, not a lifespan.
+
 ## Daily Context fragment (three of a day's words, targets in bold)
 
 > The garden's **ephemeral** blossoms had already begun to fall, and Mara

@@ -18,6 +18,7 @@ speech key (see Listen).
   `nextDue` (next scheduled review date), `missCount`.
 - `rootsParts` — the generated breakdown (below), generated once and stored.
 - `hookImage` — the generated illustration (below), generated once and stored.
+- insight (optional, generated): literal meaning, figurative meaning, connotation (prose, an optional compare line, charge, register), related words (word + short gloss), and an optional not-the-same confusable note; plus a small counter of generation attempts
 
 ## The word card
 
@@ -40,6 +41,19 @@ single "Word" row instead of forcing a fake breakdown. Generate the breakdown
 and the image once per word, store them with the record, and serve the stored
 versions afterwards (a background backfill may fill gaps for older words,
 a few at a time, review-due words first).
+
+## Insight (under each word card)
+
+Every word card carries a collapsed "Insight" section, collapsed by default so the review flow stays clean, expanding on tap. Four parts, in this order:
+
+1. **Literal meaning** — the original, concrete sense the word grew from (one or two lines).
+2. **Figurative meaning** — the extended or metaphorical use. If the word has no common figurative use, say exactly that; never invent one.
+3. **Connotation** — a short prose note on the word's emotional charge and feel, an optional "Compare …:" line contrasting a near word, and a closing line in the form "Charge: … · Register: …".
+4. **Related words** — one word per line, each with a short gloss and a speaker icon that pronounces it through the same Listen system as the word card (the user's own text-to-speech key, stored only in their browser; device voice as fallback). Where a genuinely confusable word exists, end with a "⚠️ Not the same:" line naming it and the difference.
+
+Layout rule: each part's label stands on its own line, its content begins on the next line, and the parts are separated by clear spacing — never run the four parts together in one paragraph.
+
+Generation: the Insight is stored on the word's record (see Data model). Generate it with the app's model inference the first time it is needed (when the learner expands the section), and backfill all existing words gradually and silently in the background in small batches, words in the active review cycle first. A failed generation is retried quietly (up to 3 attempts) and never shown to the learner as an error. Words added later are covered automatically.
 
 ## Study flow and the review ladder
 
@@ -91,6 +105,15 @@ a few at a time, review-due words first).
   their browser's local storage, never in the app's data, never transmitted
   anywhere except the TTS service itself. If no key is saved, fall back to
   the device's built-in voice and show a small note saying so.
+
+## Capture words from anywhere (select-to-studio)
+
+While studying, the learner constantly meets new words inside other words' cards and passages. Make every one of them capturable:
+
+- In every section of the app (word cards — definition, example, hook, Roots & Parts; Daily Contexts; Test questions and answer options; Focus; Today; My Performance; Roots & Parts), when the learner selects a word or short phrase, show a small pill fixed at the bottom centre of the screen: + Add "<selection>" to studio.
+- Never position the pill next to the selection: on touch devices the operating system's own edit menu (Copy / Look Up / Translate) appears there, and the pill must not overlap it.
+- Tapping the pill adds the selection through the same add-word action as manual entry, so the word arrives as "In studio". If the word already exists in the Lab, the pill instead reads "<selection>" is already in your Lab and adds nothing. After a successful add, the pill briefly confirms "Added ✓" and the selection clears. The pill is visible only while a selection exists.
+- Exclusions: selections inside form fields (edit forms, search boxes, settings inputs) never trigger the pill, and neither do selections that are not word-like (long passages, numbers, symbols).
 
 ## Design
 

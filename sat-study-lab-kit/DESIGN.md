@@ -31,6 +31,7 @@ Match this look and feel. It is a calm study surface, not a dashboard.
 - The passage navigator reuses the same pill language: Prev / Next pills, a
   plain "Passage N of M" counter, numbered chips with the current passage in
   the selected style.
+- Selection pill — a single dark navy pill, white text, fully rounded, fixed at the bottom centre of the screen with safe-area padding; it appears only while text is selected and is never placed next to the selection (the system edit menu lives there).
 
 ## Layout habits
 
@@ -39,3 +40,4 @@ Match this look and feel. It is a calm study surface, not a dashboard.
 - Nothing blinks, badges, or shouts. Counts and progress are stated in plain
   words ("221 words studied · 8 passages"), not gamified.
 - Empty states are one calm sentence, never an illustration or a sales pitch.
+- Insight sections — part labels stand on their own line with the content starting on the next line and clear space between parts; related words are listed one per line.
